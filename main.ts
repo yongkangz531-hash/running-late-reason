@@ -3,11 +3,13 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// A hostage negotiation with a cat: keys, eye contact, and a ransom that
-// doubles because the second treat buys silence about the first — the
-// escalation is the joke, and it fits in one breath.
+// A hostage negotiation with a cat, sharpened three ways: a precise
+// 8:47 timestamp makes it feel reported rather than invented, "tiny
+// landlord" gives the cat a memorable character in two words, and the
+// ransom still doubles — the second treat buys silence about caving,
+// which is the escalation the joke turns on.
 const entry: string =
-  "I'm late because my cat sat on my keys, looked me in the eye, and negotiated: one treat for the keys, a second for not telling anyone I paid.";
+  "I'm late because at 8:47 my cat sat on my keys, stared me down like a tiny landlord, and negotiated: one treat for the keys, a second for not telling anyone I caved.";
 
 // Gate: entry.txt must be 1-200 characters, one unpadded line.
 if (entry.length < 1 || entry.length > 200) {
